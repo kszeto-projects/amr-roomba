@@ -1,0 +1,7 @@
+copyright 1 0.410868
+cppcheck 1 0.168565
+cpplint 1 0.257047
+lint_cmake 1 0.160806
+uncrustify 1 0.181238
+xmllint 1 0.333809
+---

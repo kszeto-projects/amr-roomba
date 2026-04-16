@@ -1,0 +1,29 @@
+[1.919s] Invoking command in '/home/kszeto/Documents/Projects/amr-roomba/ros2_ws/build/examples_rclpy_executors': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/kszeto/Documents/Projects/amr-roomba/ros2_ws/build/examples_rclpy_executors/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kszeto/Documents/Projects/amr-roomba/ros2_ws/install/examples_rclpy_executors/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/build/examples_rclpy_executors/build --no-deps symlink_data
+[2.557s] running develop
+[2.557s] running egg_info
+[2.557s] creating examples_rclpy_executors.egg-info
+[2.557s] writing examples_rclpy_executors.egg-info/PKG-INFO
+[2.557s] writing dependency_links to examples_rclpy_executors.egg-info/dependency_links.txt
+[2.557s] writing entry points to examples_rclpy_executors.egg-info/entry_points.txt
+[2.559s] writing requirements to examples_rclpy_executors.egg-info/requires.txt
+[2.559s] writing top-level names to examples_rclpy_executors.egg-info/top_level.txt
+[2.559s] writing manifest file 'examples_rclpy_executors.egg-info/SOURCES.txt'
+[2.560s] reading manifest file 'examples_rclpy_executors.egg-info/SOURCES.txt'
+[2.560s] writing manifest file 'examples_rclpy_executors.egg-info/SOURCES.txt'
+[2.560s] running build_ext
+[2.560s] Creating /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/install/examples_rclpy_executors/lib/python3.12/site-packages/examples-rclpy-executors.egg-link (link to .)
+[2.560s] Installing callback_group script to /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/install/examples_rclpy_executors/lib/examples_rclpy_executors
+[2.560s] Installing composed script to /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/install/examples_rclpy_executors/lib/examples_rclpy_executors
+[2.560s] Installing custom_callback_group script to /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/install/examples_rclpy_executors/lib/examples_rclpy_executors
+[2.560s] Installing custom_executor script to /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/install/examples_rclpy_executors/lib/examples_rclpy_executors
+[2.560s] Installing listener script to /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/install/examples_rclpy_executors/lib/examples_rclpy_executors
+[2.560s] Installing talker script to /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/install/examples_rclpy_executors/lib/examples_rclpy_executors
+[2.560s] 
+[2.560s] Installed /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/build/examples_rclpy_executors
+[2.560s] running symlink_data
+[2.560s] creating /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/install/examples_rclpy_executors/share/ament_index
+[2.560s] creating /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/install/examples_rclpy_executors/share/ament_index/resource_index
+[2.560s] creating /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/install/examples_rclpy_executors/share/ament_index/resource_index/packages
+[2.560s] symbolically linking /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/build/examples_rclpy_executors/resource/examples_rclpy_executors -> /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/install/examples_rclpy_executors/share/ament_index/resource_index/packages
+[2.560s] symbolically linking /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/build/examples_rclpy_executors/package.xml -> /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/install/examples_rclpy_executors/share/examples_rclpy_executors
+[2.589s] Invoked command in '/home/kszeto/Documents/Projects/amr-roomba/ros2_ws/build/examples_rclpy_executors' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/kszeto/Documents/Projects/amr-roomba/ros2_ws/build/examples_rclpy_executors/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kszeto/Documents/Projects/amr-roomba/ros2_ws/install/examples_rclpy_executors/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/build/examples_rclpy_executors/build --no-deps symlink_data

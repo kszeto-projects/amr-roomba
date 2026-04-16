@@ -1,0 +1,17 @@
+[0.341s] Invoking command in '/home/kszeto/Documents/Projects/amr-roomba/ros2_ws/src/examples/rclpy/executors': AMENT_PREFIX_PATH=/home/kszeto/Documents/Projects/amr-roomba/ros2_ws/install/examples_rclpy_executors:${AMENT_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTEST_ADDOPTS=--tb=short --junit-xml=/home/kszeto/Documents/Projects/amr-roomba/ros2_ws/build/examples_rclpy_executors/pytest.xml --junit-prefix=examples_rclpy_executors -o cache_dir=/home/kszeto/Documents/Projects/amr-roomba/ros2_ws/build/examples_rclpy_executors/.pytest_cache PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=/home/kszeto/Documents/Projects/amr-roomba/ros2_ws/build/examples_rclpy_executors:/home/kszeto/Documents/Projects/amr-roomba/ros2_ws/install/examples_rclpy_executors/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -m pytest
+[0.804s] [1m============================= test session starts ==============================[0m
+[0.804s] platform linux -- Python 3.12.3, pytest-7.4.4, pluggy-1.4.0
+[0.808s] cachedir: /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/build/examples_rclpy_executors/.pytest_cache
+[0.808s] rootdir: /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/src/examples/rclpy
+[0.808s] configfile: pytest.ini
+[0.808s] plugins: launch-testing-3.4.10, ament-xmllint-0.17.5, ament-copyright-0.17.5, launch-testing-ros-0.26.11, ament-flake8-0.17.5, ament-lint-0.17.5, ament-pep257-0.17.5, cov-4.1.0, colcon-core-0.20.1
+[0.900s] [1mcollecting ... [0m[1m
+[0.900s] collected 3 items                                                              [0m
+[0.900s] 
+[1.225s] test/test_copyright.py [32m.[0m[32m                                                 [ 33%][0m
+[1.393s] test/test_flake8.py [32m.[0m[32m                                                    [ 66%][0m
+[1.439s] test/test_pep257.py [32m.[0m[32m                                                    [100%][0m
+[1.439s] 
+[1.439s] - generated xml file: /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/build/examples_rclpy_executors/pytest.xml -
+[1.439s] [32m============================== [32m[1m3 passed[0m[32m in 0.63s[0m[32m ===============================[0m
+[2.036s] Invoked command in '/home/kszeto/Documents/Projects/amr-roomba/ros2_ws/src/examples/rclpy/executors' returned '0': AMENT_PREFIX_PATH=/home/kszeto/Documents/Projects/amr-roomba/ros2_ws/install/examples_rclpy_executors:${AMENT_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTEST_ADDOPTS=--tb=short --junit-xml=/home/kszeto/Documents/Projects/amr-roomba/ros2_ws/build/examples_rclpy_executors/pytest.xml --junit-prefix=examples_rclpy_executors -o cache_dir=/home/kszeto/Documents/Projects/amr-roomba/ros2_ws/build/examples_rclpy_executors/.pytest_cache PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=/home/kszeto/Documents/Projects/amr-roomba/ros2_ws/build/examples_rclpy_executors:/home/kszeto/Documents/Projects/amr-roomba/ros2_ws/install/examples_rclpy_executors/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -m pytest

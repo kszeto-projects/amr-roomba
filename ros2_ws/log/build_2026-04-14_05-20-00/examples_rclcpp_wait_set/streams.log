@@ -1,0 +1,114 @@
+[0.006s] Invoking command in '/home/kszeto/Documents/Projects/amr-roomba/ros2_ws/build/examples_rclcpp_wait_set': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/src/examples/rclcpp/wait_set -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/kszeto/Documents/Projects/amr-roomba/ros2_ws/install/examples_rclcpp_wait_set
+[2.118s] -- The C compiler identification is GNU 13.3.0
+[2.118s] -- The CXX compiler identification is GNU 13.3.0
+[2.118s] -- Detecting C compiler ABI info
+[2.118s] -- Detecting C compiler ABI info - done
+[2.118s] -- Check for working C compiler: /usr/bin/cc - skipped
+[2.118s] -- Detecting C compile features
+[2.118s] -- Detecting C compile features - done
+[2.118s] -- Detecting CXX compiler ABI info
+[2.118s] -- Detecting CXX compiler ABI info - done
+[2.119s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[2.119s] -- Detecting CXX compile features
+[2.119s] -- Detecting CXX compile features - done
+[2.119s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[2.119s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[2.119s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[2.119s] -- Found example_interfaces: 0.12.0 (/opt/ros/jazzy/share/example_interfaces/cmake)
+[2.119s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[2.119s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[2.119s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.119s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.119s] -- Found rclcpp: 28.1.18 (/opt/ros/jazzy/share/rclcpp/cmake)
+[2.120s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[2.120s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[2.120s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[2.120s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[2.120s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.120s] -- Found rclcpp_components: 28.1.18 (/opt/ros/jazzy/share/rclcpp_components/cmake)
+[2.120s] -- Found std_msgs: 5.3.7 (/opt/ros/jazzy/share/std_msgs/cmake)
+[2.120s] -- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[2.120s] -- Added test 'copyright' to check source files copyright and LICENSE
+[2.120s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[2.120s] -- Configured cppcheck include dirs: /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/src/examples/rclcpp/wait_set/include
+[2.120s] -- Configured cppcheck exclude dirs and/or files: 
+[2.120s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[2.120s] -- Configured cpplint exclude dirs and/or files: 
+[2.120s] -- Added test 'lint_cmake' to check CMake code style
+[2.120s] -- Added test 'uncrustify' to check C / C++ code style
+[2.120s] -- Configured uncrustify additional arguments: 
+[2.120s] -- Added test 'xmllint' to check XML markup files
+[2.120s] -- Configuring done (2.1s)
+[2.149s] -- Generating done (0.0s)
+[2.172s] -- Build files have been written to: /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/build/examples_rclcpp_wait_set
+[2.185s] Invoked command in '/home/kszeto/Documents/Projects/amr-roomba/ros2_ws/build/examples_rclcpp_wait_set' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/src/examples/rclcpp/wait_set -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/kszeto/Documents/Projects/amr-roomba/ros2_ws/install/examples_rclcpp_wait_set
+[2.186s] Invoking command in '/home/kszeto/Documents/Projects/amr-roomba/ros2_ws/build/examples_rclcpp_wait_set': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/build/examples_rclcpp_wait_set -- -j6 -l6
+[13.346s] [  4%] [32mBuilding CXX object CMakeFiles/talker.dir/src/talker.cpp.o[0m
+[13.348s] [  8%] [32m[1mLinking CXX shared library libtalker.so[0m
+[13.348s] [  8%] Built target talker
+[13.348s] [ 12%] [32mBuilding CXX object CMakeFiles/static_wait_set.dir/src/static_wait_set.cpp.o[0m
+[17.695s] [ 16%] [32m[1mLinking CXX executable static_wait_set[0m
+[17.958s] [ 16%] Built target static_wait_set
+[17.982s] [ 20%] [32mBuilding CXX object CMakeFiles/thread_safe_wait_set.dir/src/thread_safe_wait_set.cpp.o[0m
+[25.840s] [ 25%] [32m[1mLinking CXX executable thread_safe_wait_set[0m
+[26.178s] [ 25%] Built target thread_safe_wait_set
+[26.201s] [ 29%] [32mBuilding CXX object CMakeFiles/wait_set_topics_and_timer.dir/src/wait_set_topics_and_timer.cpp.o[0m
+[33.426s] [ 33%] [32m[1mLinking CXX executable wait_set_topics_and_timer[0m
+[33.700s] [ 33%] Built target wait_set_topics_and_timer
+[33.721s] [ 37%] [32mBuilding CXX object CMakeFiles/wait_set_random_order.dir/src/wait_set_random_order.cpp.o[0m
+[41.097s] [ 41%] [32m[1mLinking CXX executable wait_set_random_order[0m
+[41.360s] [ 41%] Built target wait_set_random_order
+[41.380s] [ 45%] [32mBuilding CXX object CMakeFiles/executor_random_order.dir/src/executor_random_order.cpp.o[0m
+[46.778s] [ 50%] [32m[1mLinking CXX executable executor_random_order[0m
+[46.995s] [ 50%] Built target executor_random_order
+[47.011s] [ 54%] [32mBuilding CXX object CMakeFiles/wait_set_topics_with_different_rates.dir/src/wait_set_topics_with_different_rates.cpp.o[0m
+[52.814s] [ 58%] [32m[1mLinking CXX executable wait_set_topics_with_different_rates[0m
+[53.054s] [ 58%] Built target wait_set_topics_with_different_rates
+[53.074s] [ 62%] [32mBuilding CXX object CMakeFiles/wait_set.dir/src/wait_set.cpp.o[0m
+[58.671s] [ 66%] [32m[1mLinking CXX executable wait_set[0m
+[58.962s] [ 66%] Built target wait_set
+[58.983s] [ 70%] [32mBuilding CXX object CMakeFiles/wait_set_listener.dir/rclcpp_components/node_main_wait_set_listener.cpp.o[0m
+[61.192s] [ 75%] [32m[1mLinking CXX executable wait_set_listener[0m
+[61.284s] [ 75%] Built target wait_set_listener
+[61.303s] [ 79%] [32mBuilding CXX object CMakeFiles/listener.dir/src/listener.cpp.o[0m
+[66.719s] [ 83%] [32m[1mLinking CXX shared library liblistener.so[0m
+[66.924s] [ 83%] Built target listener
+[66.941s] [ 87%] [32mBuilding CXX object CMakeFiles/wait_set_talker.dir/rclcpp_components/node_main_wait_set_talker.cpp.o[0m
+[68.864s] [ 91%] [32m[1mLinking CXX executable wait_set_talker[0m
+[68.947s] [ 91%] Built target wait_set_talker
+[68.966s] [ 95%] [32mBuilding CXX object CMakeFiles/wait_set_composed.dir/src/wait_set_composed.cpp.o[0m
+[70.671s] [100%] [32m[1mLinking CXX executable wait_set_composed[0m
+[70.803s] [100%] Built target wait_set_composed
+[70.815s] Invoked command in '/home/kszeto/Documents/Projects/amr-roomba/ros2_ws/build/examples_rclcpp_wait_set' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/build/examples_rclcpp_wait_set -- -j6 -l6
+[70.819s] Invoking command in '/home/kszeto/Documents/Projects/amr-roomba/ros2_ws/build/examples_rclcpp_wait_set': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/build/examples_rclcpp_wait_set
+[70.826s] -- Install configuration: ""
+[70.827s] -- Execute custom install script
+[70.828s] -- Symlinking: /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/install/examples_rclcpp_wait_set/lib/examples_rclcpp_wait_set/wait_set_talker
+[70.834s] -- Symlinking: /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/install/examples_rclcpp_wait_set/lib/examples_rclcpp_wait_set/wait_set_listener
+[70.840s] -- Symlinking: /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/install/examples_rclcpp_wait_set/lib/libtalker.so
+[70.845s] -- Symlinking: /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/install/examples_rclcpp_wait_set/lib/liblistener.so
+[70.850s] -- Symlinking: /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/install/examples_rclcpp_wait_set/lib/examples_rclcpp_wait_set/wait_set
+[70.856s] -- Symlinking: /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/install/examples_rclcpp_wait_set/lib/examples_rclcpp_wait_set/static_wait_set
+[70.861s] -- Symlinking: /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/install/examples_rclcpp_wait_set/lib/examples_rclcpp_wait_set/thread_safe_wait_set
+[70.867s] -- Symlinking: /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/install/examples_rclcpp_wait_set/lib/examples_rclcpp_wait_set/wait_set_topics_and_timer
+[70.875s] -- Symlinking: /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/install/examples_rclcpp_wait_set/lib/examples_rclcpp_wait_set/wait_set_random_order
+[70.881s] -- Symlinking: /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/install/examples_rclcpp_wait_set/lib/examples_rclcpp_wait_set/executor_random_order
+[70.886s] -- Symlinking: /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/install/examples_rclcpp_wait_set/lib/examples_rclcpp_wait_set/wait_set_topics_with_different_rates
+[70.892s] -- Symlinking: /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/install/examples_rclcpp_wait_set/lib/examples_rclcpp_wait_set/wait_set_composed
+[70.897s] -- Symlinking: /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/install/examples_rclcpp_wait_set/share/ament_index/resource_index/package_run_dependencies/examples_rclcpp_wait_set
+[70.903s] -- Symlinking: /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/install/examples_rclcpp_wait_set/share/ament_index/resource_index/parent_prefix_path/examples_rclcpp_wait_set
+[70.909s] -- Symlinking: /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/install/examples_rclcpp_wait_set/share/examples_rclcpp_wait_set/environment/ament_prefix_path.sh
+[70.915s] -- Symlinking: /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/install/examples_rclcpp_wait_set/share/examples_rclcpp_wait_set/environment/ament_prefix_path.dsv
+[70.920s] -- Symlinking: /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/install/examples_rclcpp_wait_set/share/examples_rclcpp_wait_set/environment/path.sh
+[70.926s] -- Symlinking: /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/install/examples_rclcpp_wait_set/share/examples_rclcpp_wait_set/environment/path.dsv
+[70.931s] -- Symlinking: /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/install/examples_rclcpp_wait_set/share/examples_rclcpp_wait_set/local_setup.bash
+[70.937s] -- Symlinking: /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/install/examples_rclcpp_wait_set/share/examples_rclcpp_wait_set/local_setup.sh
+[70.943s] -- Symlinking: /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/install/examples_rclcpp_wait_set/share/examples_rclcpp_wait_set/local_setup.zsh
+[70.949s] -- Symlinking: /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/install/examples_rclcpp_wait_set/share/examples_rclcpp_wait_set/local_setup.dsv
+[70.953s] -- Symlinking: /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/install/examples_rclcpp_wait_set/share/examples_rclcpp_wait_set/package.dsv
+[70.959s] -- Symlinking: /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/install/examples_rclcpp_wait_set/share/ament_index/resource_index/packages/examples_rclcpp_wait_set
+[70.963s] -- Symlinking: /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/install/examples_rclcpp_wait_set/share/ament_index/resource_index/rclcpp_components/examples_rclcpp_wait_set
+[70.969s] -- Symlinking: /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/install/examples_rclcpp_wait_set/share/examples_rclcpp_wait_set/cmake/examples_rclcpp_wait_setConfig.cmake
+[70.975s] -- Symlinking: /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/install/examples_rclcpp_wait_set/share/examples_rclcpp_wait_set/cmake/examples_rclcpp_wait_setConfig-version.cmake
+[70.981s] -- Symlinking: /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/install/examples_rclcpp_wait_set/share/examples_rclcpp_wait_set/package.xml
+[70.988s] Invoked command in '/home/kszeto/Documents/Projects/amr-roomba/ros2_ws/build/examples_rclcpp_wait_set' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/build/examples_rclcpp_wait_set

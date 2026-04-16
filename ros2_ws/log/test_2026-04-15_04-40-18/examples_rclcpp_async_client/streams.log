@@ -1,0 +1,111 @@
+[0.132s] Invoking command in '/home/kszeto/Documents/Projects/amr-roomba/ros2_ws/build/examples_rclcpp_async_client': AMENT_PREFIX_PATH=/home/kszeto/Documents/Projects/amr-roomba/ros2_ws/install/examples_rclcpp_async_client:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kszeto/Documents/Projects/amr-roomba/ros2_ws/install/examples_rclcpp_async_client:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/ctest -C Release -D ExperimentalTest --no-compress-output -V --force-new-ctest-process
+[0.143s] UpdateCTestConfiguration  from :/home/kszeto/Documents/Projects/amr-roomba/ros2_ws/build/examples_rclcpp_async_client/CTestConfiguration.ini
+[0.143s] Parse Config file:/home/kszeto/Documents/Projects/amr-roomba/ros2_ws/build/examples_rclcpp_async_client/CTestConfiguration.ini
+[0.144s]    Site: ubuntu24-vm
+[0.144s]    Build name: (empty)
+[0.144s]  Add coverage exclude regular expressions.
+[0.144s] Create new tag: 20260415-0440 - Experimental
+[0.144s] UpdateCTestConfiguration  from :/home/kszeto/Documents/Projects/amr-roomba/ros2_ws/build/examples_rclcpp_async_client/CTestConfiguration.ini
+[0.144s] Parse Config file:/home/kszeto/Documents/Projects/amr-roomba/ros2_ws/build/examples_rclcpp_async_client/CTestConfiguration.ini
+[0.144s] Test project /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/build/examples_rclcpp_async_client
+[0.144s] Constructing a list of tests
+[0.144s] Done constructing a list of tests
+[0.144s] Updating test list for fixtures
+[0.144s] Added 0 tests to meet fixture requirements
+[0.145s] Checking test dependency graph...
+[0.145s] Checking test dependency graph end
+[0.145s] test 1
+[0.145s]     Start 1: copyright
+[0.145s] 
+[0.146s] 1: Test command: /usr/bin/python3 "-u" "/opt/ros/jazzy/share/ament_cmake_test/cmake/run_test.py" "/home/kszeto/Documents/Projects/amr-roomba/ros2_ws/build/examples_rclcpp_async_client/test_results/examples_rclcpp_async_client/copyright.xunit.xml" "--package-name" "examples_rclcpp_async_client" "--output-file" "/home/kszeto/Documents/Projects/amr-roomba/ros2_ws/build/examples_rclcpp_async_client/ament_copyright/copyright.txt" "--command" "/opt/ros/jazzy/bin/ament_copyright" "--xunit-file" "/home/kszeto/Documents/Projects/amr-roomba/ros2_ws/build/examples_rclcpp_async_client/test_results/examples_rclcpp_async_client/copyright.xunit.xml"
+[0.146s] 1: Working Directory: /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/src/examples/rclcpp/services/async_client
+[0.146s] 1: Test timeout computed to be: 200
+[0.248s] 1: -- run_test.py: invoking following command in '/home/kszeto/Documents/Projects/amr-roomba/ros2_ws/src/examples/rclcpp/services/async_client':
+[0.248s] 1:  - /opt/ros/jazzy/bin/ament_copyright --xunit-file /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/build/examples_rclcpp_async_client/test_results/examples_rclcpp_async_client/copyright.xunit.xml
+[0.467s] 1: No problems found, checked 1 files
+[0.479s] 1: -- run_test.py: return code 0
+[0.480s] 1: -- run_test.py: verify result file '/home/kszeto/Documents/Projects/amr-roomba/ros2_ws/build/examples_rclcpp_async_client/test_results/examples_rclcpp_async_client/copyright.xunit.xml'
+[0.492s] 1/6 Test #1: copyright ........................   Passed    0.35 sec
+[0.492s] test 2
+[0.492s]     Start 2: cppcheck
+[0.492s] 
+[0.492s] 2: Test command: /usr/bin/python3 "-u" "/opt/ros/jazzy/share/ament_cmake_test/cmake/run_test.py" "/home/kszeto/Documents/Projects/amr-roomba/ros2_ws/build/examples_rclcpp_async_client/test_results/examples_rclcpp_async_client/cppcheck.xunit.xml" "--package-name" "examples_rclcpp_async_client" "--output-file" "/home/kszeto/Documents/Projects/amr-roomba/ros2_ws/build/examples_rclcpp_async_client/ament_cppcheck/cppcheck.txt" "--command" "/opt/ros/jazzy/bin/ament_cppcheck" "--xunit-file" "/home/kszeto/Documents/Projects/amr-roomba/ros2_ws/build/examples_rclcpp_async_client/test_results/examples_rclcpp_async_client/cppcheck.xunit.xml"
+[0.492s] 2: Working Directory: /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/src/examples/rclcpp/services/async_client
+[0.492s] 2: Test timeout computed to be: 300
+[0.559s] 2: -- run_test.py: invoking following command in '/home/kszeto/Documents/Projects/amr-roomba/ros2_ws/src/examples/rclcpp/services/async_client':
+[0.559s] 2:  - /opt/ros/jazzy/bin/ament_cppcheck --xunit-file /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/build/examples_rclcpp_async_client/test_results/examples_rclcpp_async_client/cppcheck.xunit.xml
+[0.666s] 2: cppcheck 2.13.0 has known performance issues and therefore will not be used, set the AMENT_CPPCHECK_ALLOW_SLOW_VERSIONS environment variable to override this.
+[0.685s] 2: -- run_test.py: return code 0
+[0.685s] 2: -- run_test.py: verify result file '/home/kszeto/Documents/Projects/amr-roomba/ros2_ws/build/examples_rclcpp_async_client/test_results/examples_rclcpp_async_client/cppcheck.xunit.xml'
+[0.695s] 2/6 Test #2: cppcheck .........................   Passed    0.20 sec
+[0.695s] test 3
+[0.695s]     Start 3: cpplint
+[0.696s] 
+[0.696s] 3: Test command: /usr/bin/python3 "-u" "/opt/ros/jazzy/share/ament_cmake_test/cmake/run_test.py" "/home/kszeto/Documents/Projects/amr-roomba/ros2_ws/build/examples_rclcpp_async_client/test_results/examples_rclcpp_async_client/cpplint.xunit.xml" "--package-name" "examples_rclcpp_async_client" "--output-file" "/home/kszeto/Documents/Projects/amr-roomba/ros2_ws/build/examples_rclcpp_async_client/ament_cpplint/cpplint.txt" "--command" "/opt/ros/jazzy/bin/ament_cpplint" "--xunit-file" "/home/kszeto/Documents/Projects/amr-roomba/ros2_ws/build/examples_rclcpp_async_client/test_results/examples_rclcpp_async_client/cpplint.xunit.xml"
+[0.696s] 3: Working Directory: /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/src/examples/rclcpp/services/async_client
+[0.696s] 3: Test timeout computed to be: 120
+[0.762s] 3: -- run_test.py: invoking following command in '/home/kszeto/Documents/Projects/amr-roomba/ros2_ws/src/examples/rclcpp/services/async_client':
+[0.762s] 3:  - /opt/ros/jazzy/bin/ament_cpplint --xunit-file /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/build/examples_rclcpp_async_client/test_results/examples_rclcpp_async_client/cpplint.xunit.xml
+[0.886s] 3: Using '--root=..' argument
+[0.886s] 3: 
+[0.886s] 3: Done processing /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/src/examples/rclcpp/services/async_client/main.cpp
+[0.886s] 3: 
+[0.886s] 3: No problems found
+[0.901s] 3: -- run_test.py: return code 0
+[0.901s] 3: -- run_test.py: verify result file '/home/kszeto/Documents/Projects/amr-roomba/ros2_ws/build/examples_rclcpp_async_client/test_results/examples_rclcpp_async_client/cpplint.xunit.xml'
+[0.915s] 3/6 Test #3: cpplint ..........................   Passed    0.22 sec
+[0.916s] test 4
+[0.916s]     Start 4: lint_cmake
+[0.916s] 
+[0.916s] 4: Test command: /usr/bin/python3 "-u" "/opt/ros/jazzy/share/ament_cmake_test/cmake/run_test.py" "/home/kszeto/Documents/Projects/amr-roomba/ros2_ws/build/examples_rclcpp_async_client/test_results/examples_rclcpp_async_client/lint_cmake.xunit.xml" "--package-name" "examples_rclcpp_async_client" "--output-file" "/home/kszeto/Documents/Projects/amr-roomba/ros2_ws/build/examples_rclcpp_async_client/ament_lint_cmake/lint_cmake.txt" "--command" "/opt/ros/jazzy/bin/ament_lint_cmake" "--xunit-file" "/home/kszeto/Documents/Projects/amr-roomba/ros2_ws/build/examples_rclcpp_async_client/test_results/examples_rclcpp_async_client/lint_cmake.xunit.xml"
+[0.916s] 4: Working Directory: /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/src/examples/rclcpp/services/async_client
+[0.916s] 4: Test timeout computed to be: 60
+[0.975s] 4: -- run_test.py: invoking following command in '/home/kszeto/Documents/Projects/amr-roomba/ros2_ws/src/examples/rclcpp/services/async_client':
+[0.975s] 4:  - /opt/ros/jazzy/bin/ament_lint_cmake --xunit-file /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/build/examples_rclcpp_async_client/test_results/examples_rclcpp_async_client/lint_cmake.xunit.xml
+[1.051s] 4: 
+[1.051s] 4: No problems found
+[1.066s] 4: -- run_test.py: return code 0
+[1.069s] 4: -- run_test.py: verify result file '/home/kszeto/Documents/Projects/amr-roomba/ros2_ws/build/examples_rclcpp_async_client/test_results/examples_rclcpp_async_client/lint_cmake.xunit.xml'
+[1.076s] 4/6 Test #4: lint_cmake .......................   Passed    0.16 sec
+[1.076s] test 5
+[1.076s]     Start 5: uncrustify
+[1.076s] 
+[1.076s] 5: Test command: /usr/bin/python3 "-u" "/opt/ros/jazzy/share/ament_cmake_test/cmake/run_test.py" "/home/kszeto/Documents/Projects/amr-roomba/ros2_ws/build/examples_rclcpp_async_client/test_results/examples_rclcpp_async_client/uncrustify.xunit.xml" "--package-name" "examples_rclcpp_async_client" "--output-file" "/home/kszeto/Documents/Projects/amr-roomba/ros2_ws/build/examples_rclcpp_async_client/ament_uncrustify/uncrustify.txt" "--command" "/opt/ros/jazzy/bin/ament_uncrustify" "--xunit-file" "/home/kszeto/Documents/Projects/amr-roomba/ros2_ws/build/examples_rclcpp_async_client/test_results/examples_rclcpp_async_client/uncrustify.xunit.xml"
+[1.076s] 5: Working Directory: /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/src/examples/rclcpp/services/async_client
+[1.076s] 5: Test timeout computed to be: 60
+[1.140s] 5: -- run_test.py: invoking following command in '/home/kszeto/Documents/Projects/amr-roomba/ros2_ws/src/examples/rclcpp/services/async_client':
+[1.140s] 5:  - /opt/ros/jazzy/bin/ament_uncrustify --xunit-file /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/build/examples_rclcpp_async_client/test_results/examples_rclcpp_async_client/uncrustify.xunit.xml
+[1.258s] 5: No code style divergence in file 'main.cpp'
+[1.258s] 5: 
+[1.258s] 5: No problems found
+[1.277s] 5: -- run_test.py: return code 0
+[1.277s] 5: -- run_test.py: verify result file '/home/kszeto/Documents/Projects/amr-roomba/ros2_ws/build/examples_rclcpp_async_client/test_results/examples_rclcpp_async_client/uncrustify.xunit.xml'
+[1.292s] 5/6 Test #5: uncrustify .......................   Passed    0.22 sec
+[1.292s] test 6
+[1.292s]     Start 6: xmllint
+[1.292s] 
+[1.292s] 6: Test command: /usr/bin/python3 "-u" "/opt/ros/jazzy/share/ament_cmake_test/cmake/run_test.py" "/home/kszeto/Documents/Projects/amr-roomba/ros2_ws/build/examples_rclcpp_async_client/test_results/examples_rclcpp_async_client/xmllint.xunit.xml" "--package-name" "examples_rclcpp_async_client" "--output-file" "/home/kszeto/Documents/Projects/amr-roomba/ros2_ws/build/examples_rclcpp_async_client/ament_xmllint/xmllint.txt" "--command" "/opt/ros/jazzy/bin/ament_xmllint" "--xunit-file" "/home/kszeto/Documents/Projects/amr-roomba/ros2_ws/build/examples_rclcpp_async_client/test_results/examples_rclcpp_async_client/xmllint.xunit.xml"
+[1.292s] 6: Working Directory: /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/src/examples/rclcpp/services/async_client
+[1.292s] 6: Test timeout computed to be: 60
+[1.361s] 6: -- run_test.py: invoking following command in '/home/kszeto/Documents/Projects/amr-roomba/ros2_ws/src/examples/rclcpp/services/async_client':
+[1.361s] 6:  - /opt/ros/jazzy/bin/ament_xmllint --xunit-file /home/kszeto/Documents/Projects/amr-roomba/ros2_ws/build/examples_rclcpp_async_client/test_results/examples_rclcpp_async_client/xmllint.xunit.xml
+[1.733s] 6: File 'package.xml' is valid
+[1.733s] 6: 
+[1.733s] 6: No problems found
+[1.748s] 6: -- run_test.py: return code 0
+[1.748s] 6: -- run_test.py: verify result file '/home/kszeto/Documents/Projects/amr-roomba/ros2_ws/build/examples_rclcpp_async_client/test_results/examples_rclcpp_async_client/xmllint.xunit.xml'
+[1.758s] 6/6 Test #6: xmllint ..........................   Passed    0.47 sec
+[1.758s] 
+[1.758s] [0;32m100% tests passed[0;0m, 0 tests failed[0;0m out of 6
+[1.759s] 
+[1.759s] Label Time Summary:
+[1.759s] copyright     =   0.35 sec*proc (1 test)
+[1.759s] cppcheck      =   0.20 sec*proc (1 test)
+[1.759s] cpplint       =   0.22 sec*proc (1 test)
+[1.759s] lint_cmake    =   0.16 sec*proc (1 test)
+[1.759s] linter        =   1.61 sec*proc (6 tests)
+[1.759s] uncrustify    =   0.22 sec*proc (1 test)
+[1.759s] xmllint       =   0.47 sec*proc (1 test)
+[1.759s] 
+[1.759s] Total Test time (real) =   1.62 sec
+[1.771s] Invoked command in '/home/kszeto/Documents/Projects/amr-roomba/ros2_ws/build/examples_rclcpp_async_client' returned '0': AMENT_PREFIX_PATH=/home/kszeto/Documents/Projects/amr-roomba/ros2_ws/install/examples_rclcpp_async_client:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kszeto/Documents/Projects/amr-roomba/ros2_ws/install/examples_rclcpp_async_client:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/ctest -C Release -D ExperimentalTest --no-compress-output -V --force-new-ctest-process
